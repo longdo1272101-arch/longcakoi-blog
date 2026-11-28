@@ -114,6 +114,7 @@ Với mỗi đòn bẩy đã chọn:
 > **Kho chi tiết (danh sách đầy đủ đã nhóm sẵn + ưu tiên cho cá Koi):**
 > - Con số #1 — 65 kênh tăng khách tiềm năng: đọc `references/01-tang-khach-tiem-nang.md`
 > - Con số #2 — 61 chiến thuật tăng tỷ lệ chuyển đổi: đọc `references/02-tang-ty-le-chuyen-doi.md`
+> - **Vận hành đo #1 & #2 mỗi ngày** (Sổ Khách Tiềm Năng + lịch rà soát): đọc `references/03-do-khach-tiem-nang-hang-ngay.md`
 >
 > Mở file tương ứng khi cần kê "đơn thuốc" chi tiết cho đòn bẩy đó.
 
