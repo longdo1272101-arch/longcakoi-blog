@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://longcakoi.com/sitemap.xml
+Disallow: /mau-bai-viet/
